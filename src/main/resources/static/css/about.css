@@ -1,0 +1,150 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7fb;
+}
+
+
+/* About Section */
+
+.about-section {
+    padding: 50px 0;
+}
+
+
+.about-card {
+
+    background: white;
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.about-card h1 {
+
+    text-align: center;
+
+    color: #0d6efd;
+
+    margin-bottom: 25px;
+
+}
+
+
+.about-card h2 {
+
+    margin-top: 30px;
+
+    color: #333;
+
+    border-left: 5px solid #0d6efd;
+
+    padding-left: 10px;
+
+}
+
+
+.about-card p {
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    color: #555;
+
+}
+
+
+
+/* Features */
+
+.features {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+
+    gap: 20px;
+
+    margin-top: 20px;
+
+}
+
+
+
+.feature-box {
+
+    background: #f8f9fa;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+}
+
+
+
+.feature-box:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+.feature-box h3 {
+
+    color: #0d6efd;
+
+    font-size: 20px;
+
+}
+
+
+
+.feature-box p {
+
+    font-size: 15px;
+
+}
+
+
+
+/* Technology */
+
+.tech {
+
+    text-align: center;
+
+    font-weight: 600;
+
+    color: #0d6efd !important;
+
+}
+
+
+/* Footer */
+
+footer {
+
+    background: #212529;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    margin-top:20px;
+
+}

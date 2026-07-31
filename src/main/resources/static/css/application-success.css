@@ -1,0 +1,28 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial,sans-serif;
+}
+
+.success-box{
+    width:600px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.success-box h1{
+    font-size:70px;
+}
+
+.success-box h2{
+    margin-top:20px;
+    color:#198754;
+}
+
+.success-box p{
+    margin-top:20px;
+    color:#555;
+    font-size:18px;
+}

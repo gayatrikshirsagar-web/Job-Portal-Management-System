@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Contact Us</title>
+
+    <link rel="stylesheet"
+          th:href="@{/css/contact.css}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Contact Us</h2>
+
+    <p class="subtitle">
+        We'd love to hear from you.
+    </p>
+
+    <form th:action="@{/contact}"
+          th:object="${contact}"
+          method="post">
+
+        <label>Name</label>
+
+        <input type="text"
+               th:field="*{name}"
+               required>
+
+        <label>Email</label>
+
+        <input type="email"
+               th:field="*{email}"
+               required>
+
+        <label>Subject</label>
+
+        <input type="text"
+               th:field="*{subject}"
+               required>
+
+        <label>Message</label>
+
+        <textarea rows="6"
+                  th:field="*{message}"
+                  required>
+        </textarea>
+
+        <button type="submit">
+
+            Send Message
+
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>

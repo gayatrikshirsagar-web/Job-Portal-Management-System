@@ -1,0 +1,47 @@
+body{
+
+    background:#f4f6f9;
+
+    font-family:Arial,sans-serif;
+
+}
+
+.job-card{
+
+    border:none;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+
+    transition:.3s;
+
+}
+
+.job-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,.2);
+
+}
+
+.job-card h3{
+
+    color:#0d6efd;
+
+}
+
+.company{
+
+    color:#555;
+
+    margin-bottom:20px;
+
+}
+
+.card-body{
+
+    padding:25px;
+
+}

@@ -2,61 +2,139 @@
 
 ## Overview
 
-The Job Portal Management System is a web application being developed using Spring Boot. It aims to connect job seekers with recruiters by providing a platform to post, search, and apply for jobs.
+The Job Portal Management System is a full-stack web application being developed using Spring Boot, MySQL, and Thymeleaf. It aims to connect job seekers with recruiters by providing a platform where recruiters can post jobs and job seekers can search and apply for them.
 
-This project is being developed as part of my internship preparation to demonstrate full-stack Java development skills.
+This project is being developed as part of my internship preparation to strengthen my Java Full Stack Development skills and build a portfolio-ready application.
+
+---
 
 ## Current Progress
 
-- Project created using Spring Initializr
-- Imported into Eclipse IDE
+### Completed
+
+- Spring Boot project created using Spring Initializr
+- Project imported into Eclipse IDE
 - Maven dependencies configured
-- Git initialized
-- GitHub repository setup in progress
-- Lombok installed
+- Git repository initialized
+- GitHub repository created
+- Lombok configured
 - Apache Tomcat configured
-- MySQL installation completed
+- MySQL database connected
 - MySQL Workbench installed
-- Basic Spring Boot application running successfully
+- Spring Boot application running successfully
+- Employee Entity created
+- Spring Data JPA Repository implemented
+- Service layer implemented
+- REST Controller implemented
+- Employee CRUD APIs developed
+- CRUD operations tested successfully using Postman
+
+### In Progress
+
+- Thymeleaf integration
+- Home page development
+- HTML, CSS and Bootstrap integration
+
+---
 
 ## Technologies Used
 
+### Backend
+
 - Java 21
 - Spring Boot
-- Maven
-- Eclipse IDE
-- Apache Tomcat
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+
+### Database
+
 - MySQL
 - MySQL Workbench
+
+### Frontend
+
+- HTML5
+- CSS3
+- Bootstrap 5 (In Progress)
+- JavaScript (Planned)
+- Thymeleaf (In Progress)
+
+### Tools
+
+- Eclipse IDE
+- Maven
+- Postman
 - Git
 - GitHub
+
+---
 
 ## Project Structure
 
 ```text
 jobportal/
+│
 ├── src/
 │   ├── main/
-│   ├── test/
+│   │   ├── java/
+│   │   │   └── com/gayatrikshirsagar/jobportal/
+│   │   │       ├── controller/
+│   │   │       ├── entity/
+│   │   │       ├── repository/
+│   │   │       ├── service/
+│   │   │       └── JobportalApplication.java
+│   │   │
+│   │   └── resources/
+│   │       ├── static/
+│   │       ├── templates/
+│   │       └── application.properties
+│   │
+│   └── test/
+│
 ├── pom.xml
-├── mvnw
-├── mvnw.cmd
-└── README.md
+├── README.md
 ```
 
-## Upcoming Features
+---
 
-- Database configuration
+## REST API Endpoints
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| POST | /employee | Create Employee |
+| GET | /employee | Get All Employees |
+| GET | /employee/{id} | Get Employee By ID |
+| PUT | /employee/{id} | Update Employee |
+| DELETE | /employee/{id} | Delete Employee |
+
+---
+
+## Future Enhancements
+
+- Responsive Home Page
 - User Registration
 - User Login
+- Role-Based Authentication
 - Admin Dashboard
 - Recruiter Dashboard
-- Job Posting
-- Job Search
+- Job Posting Module
+- Job Search Module
 - Apply for Jobs
+- Resume Upload
 - Profile Management
-- Responsive UI using HTML, CSS, Bootstrap, and JavaScript
+- Email Notifications
+- Spring Security
+- Form Validation
+- Responsive UI using Bootstrap
+- Deployment on Cloud
+
+---
 
 ## Author
 
-**Gayatri Kshirsagar**
+**Gayatri Vilas Kshirsagar**
+
+B.Tech – Electronics & Telecommunication Engineering
+
+Java Full Stack Developer

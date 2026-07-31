@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<title>My Profile</title>
+
+<link rel="stylesheet"
+th:href="@{/css/profile.css}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>My Profile</h2>
+
+<form th:action="@{/profile/update}"
+      method="post"
+      th:object="${user}">
+
+<input type="hidden"
+th:field="*{id}">
+
+<label>Name</label>
+
+<input type="text"
+th:field="*{name}"
+readonly>
+
+<label>Email</label>
+
+<input type="email"
+th:field="*{email}"
+readonly>
+
+<label>Role</label>
+
+<input type="text"
+th:field="*{role}"
+readonly>
+
+<label>Phone</label>
+
+<input type="text"
+th:field="*{phone}">
+
+<label>City</label>
+
+<input type="text"
+th:field="*{city}">
+
+<label>Qualification</label>
+
+<input type="text"
+th:field="*{qualification}">
+
+<label>Skills</label>
+
+<textarea
+th:field="*{skills}">
+</textarea>
+
+<label>Resume</label>
+
+<input type="text"
+th:field="*{resume}"
+placeholder="Resume.pdf">
+
+<button type="submit">
+
+Save Changes
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
