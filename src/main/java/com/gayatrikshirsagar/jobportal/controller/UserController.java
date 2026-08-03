@@ -71,7 +71,15 @@ public class UserController {
             // Save logged-in user's email in session
             session.setAttribute("loggedInUser", user.getEmail());
 
-            return "redirect:/dashboard";
+            // Redirect based on role
+            if ("RECRUITER".equals(user.getRole())) {
+
+                return "redirect:/recruiter-dashboard";
+
+            } else {
+
+                return "redirect:/dashboard";
+            }
         }
 
         model.addAttribute("error", "Invalid Email or Password");
@@ -80,7 +88,7 @@ public class UserController {
     }
 
     // =========================
-    // Dashboard
+    // Job Seeker Dashboard
     // =========================
 
     @GetMapping("/dashboard")
@@ -98,16 +106,7 @@ public class UserController {
 
         model.addAttribute("user", user);
 
-        if(user.getRole().equals("JOB_SEEKER")){
-
-            return "dashboard";
-
-        }
-        else{
-
-            return "recruiter-dashboard";
-
-        }
+        return "dashboard";
     }
 
     // =========================
